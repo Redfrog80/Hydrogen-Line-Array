@@ -1,0 +1,308 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "e40886c1-cce8-48dc-9924-9216946b5f2c")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 36.83 41.91)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "03956ac0-b9ec-4c63-9ddb-527152ae60bc")
+		(property "Sheetname" "txco_sdr"
+			(at 36.83 41.1984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "txco.kicad_sch"
+			(at 36.83 46.3046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "phasedarrayhub"
+				(path "/e40886c1-cce8-48dc-9924-9216946b5f2c"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 36.83 24.13)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "24ce15fd-0025-4694-9b55-6a8e84a0507f")
+		(property "Sheetname" "power_supply"
+			(at 36.83 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_supply.kicad_sch"
+			(at 36.83 36.1446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "phasedarrayhub"
+				(path "/e40886c1-cce8-48dc-9924-9216946b5f2c"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 102.87 31.75)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2968c525-5b22-4447-803f-a300ded57f5f")
+		(property "Sheetname" "usb power muxes"
+			(at 102.87 31.0384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_downstream_power.kicad_sch"
+			(at 102.87 36.1446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "phasedarrayhub"
+				(path "/e40886c1-cce8-48dc-9924-9216946b5f2c"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 68.58 24.13)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6b01b0cc-0745-4dff-9a8b-4270a94b104c")
+		(property "Sheetname" "usb upstream port"
+			(at 68.58 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_port_1.kicad_sch"
+			(at 68.58 36.1446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "phasedarrayhub"
+				(path "/e40886c1-cce8-48dc-9924-9216946b5f2c"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 102.87 24.13)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "8f0fea37-184a-4831-bbfc-2d40d9dd1bce")
+		(property "Sheetname" "usb downstream ports"
+			(at 102.87 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_downstream.kicad_sch"
+			(at 102.87 28.5246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "phasedarrayhub"
+				(path "/e40886c1-cce8-48dc-9924-9216946b5f2c"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 85.09 24.13)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "af351d22-219a-433d-aa33-30542d89d4a6")
+		(property "Sheetname" "usb eeprom"
+			(at 85.09 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_eeprom.kicad_sch"
+			(at 85.09 36.1446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "phasedarrayhub"
+				(path "/e40886c1-cce8-48dc-9924-9216946b5f2c"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 52.07 24.13)
+		(size 12.7 11.43)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b873bf44-ccb6-428b-af5f-c8068073a3cd")
+		(property "Sheetname" "usb hub"
+			(at 52.07 23.4184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb_hub.kicad_sch"
+			(at 52.07 36.1446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "phasedarrayhub"
+				(path "/e40886c1-cce8-48dc-9924-9216946b5f2c"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
